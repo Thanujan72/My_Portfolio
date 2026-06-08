@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact · Thanujan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;500;600;700;800&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html#about">about</a></li>
+      <li><a href="index.html#skills">skills</a></li>
+      <li><a href="index.html#projects">projects</a></li>
+      <li><a href="contact.html" style="color:var(--cyan)">contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="pg-hero">
+    <div class="hero-tag fade-up">// let's_connect()</div>
+    <h1 class="hero-name fade-up">
+      <span class="nh1">GET IN</span><br>
+      <span class="nh2">TOUCH</span>
+    </h1>
+    <p class="hero-sub fade-up" style="animation:none;opacity:1;margin-top:1rem;">
+      Open to freelance, remote roles &amp; cool collaborations.
+    </p>
+    <div class="orb"></div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="ct-wrap">
+
+    <!-- LEFT — CONTACT INFO -->
+    <div class="ct-info">
+
+      <div class="avail fade-up">
+        <span class="avail-dot"></span>
+        Available for new projects
+      </div>
+
+      <a href="mailto:thanujanmaruthaveeran@gmail.com" class="info-card fade-up">
+        <div class="info-ico">📧</div>
+        <div class="info-text">
+          <div class="info-lbl">Email</div>
+          <div class="info-val">thanujanmaruthaveeran@gmail.com</div>
+        </div>
+      </a>
+
+      <div class="info-card fade-up" style="cursor:default;">
+        <div class="info-ico">📍</div>
+        <div class="info-text">
+          <div class="info-lbl">Location</div>
+          <div class="info-val">Sri Lanka 🇱🇰</div>
+        </div>
+      </div>
+
+      <a href="https://github.com/Thanujan72" target="_blank" rel="noopener" class="info-card fade-up">
+        <div class="info-ico">🐙</div>
+        <div class="info-text">
+          <div class="info-lbl">GitHub</div>
+          <div class="info-val">github.com/Thanujan72</div>
+        </div>
+      </a>
+
+      <a href="linkedin.com/in/maruthaveeran-thanujan-0177bb397" target="_blank" rel="noopener" class="info-card fade-up">
+        <div class="info-ico">💼</div>
+        <div class="info-text">
+          <div class="info-lbl">LinkedIn</div>
+          <div class="info-val">linkedin.com/in/thanujan</div>
+        </div>
+      </a>
+    </div>
+
+    <!-- RIGHT — CONTACT FORM -->
+    <div class="ct-form-box fade-up">
+      <div class="s-label" style="margin-bottom:1.8rem;">send a message</div>
+
+      <!-- Replace YOUR_FORMSPREE_ENDPOINT with actual Formspree URL when ready -->
+      <form id="contactForm" action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT" method="POST" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Full Name</label>
+            <input type="text" id="fname" name="name" placeholder="Your name" autocomplete="off">
+            <span class="field-err" id="fnameErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" name="email" placeholder="your@email.com" autocomplete="off">
+            <span class="field-err" id="femailErr"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fsubject">Subject</label>
+          <input type="text" id="fsubject" name="subject" placeholder="What's this about?" autocomplete="off">
+          <span class="field-err" id="fsubjectErr"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="fmessage">Message</label>
+          <textarea id="fmessage" name="message" placeholder="Tell me about your project or idea..."></textarea>
+          <span class="field-err" id="fmessageErr"></span>
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn-send" id="sendBtn">send_message()</button>
+          <div class="success-msg" id="successMsg">Message sent! I'll get back to you soon.</div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2026 <span class="foot-hl">Thanujan</span> · All rights reserved</span>
+    <span>Built with <span class="foot-hl">MERN Stack</span> &amp; 💙</span>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>
